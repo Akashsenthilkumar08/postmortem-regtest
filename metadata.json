@@ -1,0 +1,6 @@
+{
+  "name": "Postmortem-to-Regression-Test Agent",
+  "description": "Python agent that turns historical GitHub bug reports into verified fail-before/pass-after pytest regression tests using Superlinked SIE and Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
